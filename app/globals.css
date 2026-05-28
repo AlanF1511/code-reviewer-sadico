@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+  --vn-bg: #0f0f14;
+  --vn-bg-elevated: #16161f;
+  --vn-bg-panel: #1a1a24;
+  --vn-border: #2a2a38;
+
+  --vn-accent-pink: #ff6b9d;
+  --vn-accent-purple: #7c5cff;
+  --vn-accent-pink-muted: color-mix(in srgb, #ff6b9d 25%, transparent);
+  --vn-accent-purple-muted: color-mix(in srgb, #7c5cff 20%, transparent);
+
+  --vn-bubble-bg: #f4f0eb;
+  --vn-bubble-text: #1a1a24;
+  --vn-bubble-border: #e8e2da;
+  --vn-bubble-name-bg: var(--vn-accent-purple);
+
+  --vn-editor-bg: #12121a;
+  --vn-editor-text: #e8e6f0;
+  --vn-editor-caret: var(--vn-accent-pink);
+
+  --vn-success: #4ade80;
+  --vn-error: #f87171;
+  --vn-warning: #fbbf24;
+
+  --vn-radius-bubble: 1rem 1rem 0.25rem 1rem;
+  --vn-shadow-glow-pink: 0 0 24px var(--vn-accent-pink-muted);
+  --vn-shadow-glow-purple: 0 0 32px var(--vn-accent-purple-muted);
+
+  --background: var(--vn-bg);
+  --foreground: var(--vn-editor-text);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-vn-bg: #0f0f14;
+  --color-vn-panel: #1a1a24;
+  --color-vn-pink: #ff6b9d;
+  --color-vn-purple: #7c5cff;
+  --color-vn-bubble: #f4f0eb;
+}
+
+body {
+  background: var(--vn-bg);
+  background-image: radial-gradient(
+    ellipse 80% 50% at 100% 0%,
+    var(--vn-accent-purple-muted),
+    transparent 70%
+  );
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  min-height: 100vh;
+}
